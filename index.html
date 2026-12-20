@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PortalTab — Two Window Physics</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main id="app">
+  <header>
+    <h1>PortalTab</h1>
+    <p>Two-window physics handoff</p>
+  </header>
+  <section class="hud" aria-live="polite">
+    <span>Window ID: <strong id="window-id">Connecting…</strong></span>
+    <span>Peer: <strong id="peer-status">Searching…</strong></span>
+    <span>Portal: <strong id="portal-status">Inactive</strong></span>
+    <button id="spawn-button" type="button">Reset / Spawn Ball</button>
+  </section>
+  <p class="instructions">Open this exact URL in two separate browser windows. Place them side-by-side. Click or drag on the canvas to launch the ball.</p>
+  <canvas id="scene" aria-label="Physics sandbox"></canvas>
+  <footer id="help">Drag to flick. The ball transfers when it reaches a connected left/right edge.</footer>
+</main>
+</body>
+</html>
